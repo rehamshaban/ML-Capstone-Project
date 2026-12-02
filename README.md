@@ -1,25 +1,37 @@
-ML-Capstone-Project
+# ML Capstone Project - Cardiovascular Disease
 
-Machine Learning Capstone Project
+A complete Machine Learning project that analyzes cardiovascular disease data using three machine learning approaches: Regression, Classification, and Clustering.
 
-This project focuses on applying Machine Learning techniques to analyze cardiovascular disease data and build predictive models.
+The project covers data understanding, cleaning, preprocessing, exploratory data analysis (EDA), model building, evaluation, and results comparison.
 
-Project Objectives
+## Links
 
-- Explore and understand the dataset.
-- Perform data cleaning and preprocessing.
-- Conduct Exploratory Data Analysis (EDA).
-- Apply Machine Learning algorithms.
-- Train and evaluate predictive models.
-- Compare model performance.
+- **Final Report:** `project_report.pdf`
+- **Google Colab Notebook:** [https://colab.research.google.com/drive/1DJ_Ym2OvuAJ4YK4Ly9FTS9VJNV-uh4bh?usp=sharing]
+- **GitHub Repository:** [ML-Capstone-Project](https://github.com/rehashaban/ML-Capstone-Project)
+- **Notebook:** `notebooks/ML_Capstone_Project.ipynb`
 
-Dataset
+## Dataset
 
-- Dataset: Cardiovascular Disease Dataset
-- File: "cardio_train.csv"
-- Format: CSV
+- **Dataset:** Cardiovascular Disease Dataset
+- **File:** `cardio_train.csv`
+- **Format:** CSV
+- **Target:** Cardiovascular disease (cardio)
 
-Technologies & Tools
+## Machine Learning Models
+
+### Regression
+- Linear Regression
+
+### Classification
+- Logistic Regression
+- Decision Tree
+- Random Forest
+
+### Clustering
+- K-Means
+
+## Technologies & Tools
 
 - Python
 - Google Colab
@@ -31,8 +43,9 @@ Technologies & Tools
 - Scikit-learn
 - GitHub
 
-Project Structure
+## Project Structure
 
+```text
 ML-Capstone-Project/
 │
 ├── data/
@@ -42,20 +55,27 @@ ML-Capstone-Project/
 │   └── ML_Capstone_Project.ipynb
 │
 ├── results/
+│   ├── histograms.png
+│   ├── kmeans_clustering.png
+│   ├── logistic_confusion_matrix.png
+│   ├── decision_tree_confusion_matrix.png
+│   └── random_forest_confusion_matrix.png
 │
+├── project_report.pdf
 └── README.md
+```
 
-Project Workflow
+## Project Workflow
 
 1. Data Collection
 2. Data Understanding
 3. Data Cleaning and Preprocessing
-4. Exploratory Data Analysis
+4. Exploratory Data Analysis (EDA)
 5. Feature Engineering
 6. Model Building
 7. Model Evaluation
 8. Results and Conclusions
 
-Project Status
+## Project Status
 
-In Progress
+Completed
